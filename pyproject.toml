@@ -1,0 +1,13 @@
+[project]
+name = "litellm-repro"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11.0, <3.13"
+dependencies = [
+    "langchain-community>=0.3.25",
+    "langchain-core>=0.3.72",
+    "langgraph>=0.4.3",
+    "litellm[proxy]>=1.74.15.post1",
+    "langchain-openai>=0.3.16"
+]
